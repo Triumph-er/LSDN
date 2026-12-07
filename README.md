@@ -25,4 +25,4 @@ pip install -r requirements.txt
 The DGCN forecasting backbone is based on STIDGCN.
 We acknowledge the original authors for their implementation.
 
-Original implementation: https://github.com/Aoyu-Liu/STIDGCN
+
