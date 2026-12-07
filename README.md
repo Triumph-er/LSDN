@@ -20,14 +20,9 @@ Install a CUDA-compatible PyTorch build for GPU execution.
 pip install -r requirements.txt
 ```
 
-## Data
+## Acknowledgment and Reference
 
-Data and checkpoints are not included in this code-only release.
-The commands below use prepared PEMS08 data splits:
+The DGCN forecasting backbone is based on STIDGCN.
+We acknowledge the original authors for their implementation.
 
-```text
-data/PEMS08/train.npz
-data/PEMS08/val.npz
-data/PEMS08/test.npz
-```
-
+Original implementation: https://github.com/Aoyu-Liu/STIDGCN
